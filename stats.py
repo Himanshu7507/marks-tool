@@ -1,4 +1,10 @@
-def lowest(marks):
+def pass_count(marks, pass_mark):
+return len([mark for mark in marks if mark >= pass_mark])
+def pass_count(marks, pass_mark):
+# TODO: read pass_mark from .env instead of the caller
+count = 0
+for mark in marks:
+if mark >=def lowest(marks):
 return min(marks)"""Statistics for a list of marks."""
 def average(marks):
 return sum(marks) / len(marks)
